@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** | JEFFRIN I | **Reg. No.:** | 212225240060  |
+| **Name:** | JACOB ANTONY M | **Reg. No.:** | 212225040137  |
 |---|---|---|---|
 | **Date:** | 4/12/26 | **Batch / Section:** | 26OD2248 |
 
